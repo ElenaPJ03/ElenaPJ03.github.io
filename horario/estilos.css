@@ -1,7 +1,9 @@
 caption{
-    border: 1px solid;
+    border: 2px double;
     padding: 10px;
     text-align: center;
+    border-radius: 10px;
+    border-color: #628f86;
 }
 
 table, tr, th{
@@ -62,9 +64,28 @@ h1{
     padding: 10px; 
 }
 
+.colorTexto1{
+    color: #628f86;
+    font-weight: bold;
+}
+
+.sombraTexto1{
+    text-shadow: 100px grey;
+}
+
+.colorHoras{
+    background-color: #97d3c7;
+    font-weight: bold;
+}
+
+.colorEncabezado{
+    background-color: #628f86;
+    font-weight: bold;
+}
+
 footer{
     display: flex;
     align-items: flex-end; 
     justify-content: center;
-    height: 500px; 
+    height: 400px; 
 }
