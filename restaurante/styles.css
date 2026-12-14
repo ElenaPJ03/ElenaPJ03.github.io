@@ -1,0 +1,158 @@
+/* Base y tipografía */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #2d2622;
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* Fondo cálido con patrón sutil en los laterales */
+    background-color: #f3e8da;
+    background-image:
+        radial-gradient(rgba(140, 59, 43, 0.22) 1.6px, transparent 1.6px),
+        radial-gradient(rgba(63, 89, 70, 0.18) 1.6px, #f3e8da 1.6px);
+    background-size: 28px 28px;
+    background-position: 0 0, 14px 14px;
+}
+
+/* Cabecera e imagen principal */
+header {
+    background-color: #f9f1e7;
+    text-align: center;
+    padding: 28px 16px 20px;
+    border-bottom: 2px solid #decbb5;
+}
+
+header h1 {
+    font-size: 2.1rem;
+    color: #8c3b2b;
+    margin-bottom: 16px;
+    letter-spacing: 0.5px;
+}
+
+header img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(45, 38, 34, 0.15);
+}
+
+/* Menú de recetas */
+nav {
+    background-color: #8c3b2b;
+    padding: 10px 16px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav li a {
+    font-family: system-ui, -apple-system, sans-serif;
+    display: inline-block;
+    color: #fffaf5;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 6px 14px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+nav li a:hover,
+nav li a:focus-visible {
+    background-color: #63271b;
+}
+
+/* Contenido principal centrado con tono cálido */
+main {
+    width: 100%;
+    max-width: 820px;
+    margin: 30px auto;
+    padding: 24px 28px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #f7ede1;
+    border-left: 4px solid #cfab86;
+    border-right: 4px solid #cfab86;
+}
+
+section {
+    width: 100%;
+    max-width: 680px;
+}
+
+section p {
+    font-size: 1.05rem;
+    margin-bottom: 22px;
+    text-align: center;
+}
+
+section ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+section ul li a {
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #8c3b2b;
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+section ul li a:hover,
+section ul li a:focus-visible {
+    color: #5e2418;
+    border-bottom-color: #5e2418;
+}
+
+/* Pie de página */
+footer {
+    background-color: #2d2622;
+    color: #f3ece4;
+    text-align: center;
+    padding: 18px 16px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+footer a {
+    color: #f6c7b6;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* En móviles quitamos los bordes laterales para ganar espacio */
+@media (max-width: 850px) {
+    main {
+        border-left: none;
+        border-right: none;
+        padding: 20px 16px;
+    }
+}

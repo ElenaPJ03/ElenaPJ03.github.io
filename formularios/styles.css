@@ -1,0 +1,374 @@
+/* Base general */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #ffffff;
+    color: #000000;
+    margin: 0;
+    padding: 16px 12px 30px;
+}
+
+main {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+/* =========================================================
+   PRIMER FORMULARIO: HOJA DE INSCRIPCIÓN (Imagen 1)
+   ========================================================= */
+header {
+    max-width: 680px;
+    margin: 0 auto 14px;
+    text-align: center;
+    font-family: "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
+}
+
+header h2 {
+    margin: 4px 0;
+    font-weight: bold;
+    letter-spacing: 0.4px;
+}
+
+header h2:first-child {
+    font-size: 1.25rem;
+}
+
+header h2:nth-child(2) {
+    font-size: 1.15rem;
+}
+
+/* Bloques fieldset del primer formulario */
+form:first-of-type fieldset {
+    border: 1px solid #666666;
+    margin: 0 0 12px 0;
+    padding: 10px 14px 12px;
+}
+
+form:first-of-type legend {
+    background-color: #ffffff;
+    border: 1px solid #666666;
+    padding: 1px 6px;
+    font-size: 0.88rem;
+    font-weight: normal;
+}
+
+/* Colores exactos de los 3 bloques */
+form:first-of-type fieldset:nth-of-type(1) {
+    background-color: #a8a8a8; /* Gris */
+}
+
+form:first-of-type fieldset:nth-of-type(2) {
+    background-color: #f3c19a; /* Melocotón / naranja claro */
+}
+
+form:first-of-type fieldset:nth-of-type(3) {
+    background-color: #ab6b72; /* Granate / marrón rojizo */
+}
+
+/* Filas y columnas de Datos Personales (Imagen 1) */
+.fila-3 {
+    display: grid;
+    grid-template-columns: 1.35fr 1.35fr 1.2fr;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.fila-3-medio {
+    display: grid;
+    grid-template-columns: 1.35fr 0.7fr 1.2fr;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.fila-2 {
+    display: grid;
+    grid-template-columns: 2.35fr 1.5fr;
+    gap: 18px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    font-size: 0.85rem;
+    margin-bottom: 2px;
+}
+
+.campo input[type="text"],
+.campo select {
+    width: 100%;
+    height: 22px;
+    background-color: #ffffff;
+    border: 1px solid #888888;
+    padding: 1px 4px;
+    font-size: 0.84rem;
+}
+
+.campo select {
+    width: 90px;
+}
+
+/* Opciones de Forma de Acceso */
+.lista-radio {
+    margin-left: 34px;
+    font-size: 0.85rem;
+    line-height: 1.65;
+}
+
+.sub-radio {
+    margin-left: 26px;
+}
+
+.lista-radio input[type="text"] {
+    height: 20px;
+    width: 165px;
+    border: 1px solid #888888;
+    background-color: #ffffff;
+    padding: 1px 4px;
+    margin-left: 4px;
+}
+
+/* Documentos adjuntados */
+.docs-fila {
+    display: flex;
+    gap: 45px;
+    margin-bottom: 6px;
+    font-size: 0.85rem;
+}
+
+.docs-otros {
+    font-size: 0.85rem;
+}
+
+.docs-otros input[type="text"] {
+    height: 20px;
+    width: 165px;
+    border: 1px solid #888888;
+    background-color: #ffffff;
+    padding: 1px 4px;
+    margin-left: 4px;
+}
+
+/* Botones Enviar Solicitud / Limpiar datos */
+.botones-form1 {
+    text-align: center;
+    margin: 12px 0 38px;
+}
+
+.botones-form1 input[type="submit"],
+.botones-form1 input[type="reset"] {
+    background-color: #efefef;
+    color: #000000;
+    border: 1px solid #888888;
+    padding: 4px 10px;
+    font-size: 0.92rem;
+    margin: 0 3px;
+    cursor: pointer;
+}
+
+/* =========================================================
+   SEGUNDO FORMULARIO: AMIGOS DE LA INFORMÁTICA (Imagen 2)
+   ========================================================= */
+.titulo-club {
+    text-align: center;
+    font-family: "Times New Roman", Times, serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 1.18rem;
+    margin: 0 0 14px;
+    line-height: 1.25;
+}
+
+/* Tarjetas doradas con esquina redondeada arriba-izquierda y abajo-derecha */
+form:nth-of-type(2) fieldset {
+    border: none;
+    border-radius: 34px 0 34px 0;
+    padding: 10px 20px 18px;
+    margin: 0 0 18px 0;
+    box-shadow: 7px 7px 10px rgba(0, 0, 0, 0.28);
+    position: relative;
+}
+
+form:nth-of-type(2) fieldset:nth-of-type(1) {
+    background-color: #c99b42; /* Dorado oscuro */
+}
+
+form:nth-of-type(2) fieldset:nth-of-type(2) {
+    background-color: #f7c352; /* Amarillo dorado */
+}
+
+/* Leyenda alineada arriba a la derecha dentro de cada tarjeta */
+form:nth-of-type(2) legend {
+    float: right;
+    font-family: "Times New Roman", Times, serif;
+    font-style: italic;
+    font-size: 0.85rem;
+    color: #000000;
+    padding: 0 2px 4px 0;
+}
+
+/* Filas alineadas a la derecha en la etiqueta (Nombre:, Domicilio:, etc.) */
+.fila-club {
+    clear: both;
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+    font-size: 0.86rem;
+}
+
+.fila-club > label:first-child {
+    width: 155px;
+    text-align: right;
+    font-weight: bold;
+    padding-right: 6px;
+    flex-shrink: 0;
+}
+
+.fila-club input[type="text"],
+.fila-club select {
+    height: 21px;
+    border: 1px solid #999999;
+    background-color: #ffffff;
+    padding: 1px 4px;
+    font-size: 0.82rem;
+}
+
+.input-largo {
+    width: 390px;
+}
+
+.input-medio {
+    width: 175px;
+}
+
+.input-fecha {
+    width: 145px;
+}
+
+.input-tel {
+    width: 95px;
+}
+
+.opciones-linea {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+/* Caja select múltiple arriba a la derecha en el segundo fieldset */
+.bloque-componentes {
+    clear: both;
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.bloque-componentes label {
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+.bloque-componentes select[multiple] {
+    width: 92px;
+    height: 70px;
+    border: 1px solid #999999;
+    background-color: #ffffff;
+    font-size: 0.82rem;
+}
+
+/* Cuadrícula 3x2 de actividades favoritas */
+.titulo-bloque-club {
+    display: block;
+    font-weight: bold;
+    font-size: 0.85rem;
+    margin-bottom: 4px;
+}
+
+.grid-actividades {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    column-gap: 24px;
+    row-gap: 4px;
+    margin-bottom: 14px;
+    font-size: 0.85rem;
+}
+
+.grid-actividades label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Textarea y película favorita */
+.textarea-club {
+    width: 82%;
+    height: 54px;
+    border: 1px solid #999999;
+    background-color: #ffffff;
+    margin-bottom: 12px;
+    resize: both;
+}
+
+.fila-peli {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+.fila-peli input[type="text"] {
+    width: 175px;
+    height: 21px;
+    border: 1px solid #999999;
+    background-color: #ffffff;
+    padding: 1px 4px;
+}
+
+/* Botones marrones tipo píldora (Enviar / Cancelar) */
+.botones-form2 {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.botones-form2 input[type="submit"],
+.botones-form2 input[type="reset"] {
+    width: 270px;
+    height: 28px;
+    background-color: #543e12;
+    color: #ffffff;
+    border: 1px solid #3c2b0a;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.botones-form2 input[type="submit"]:hover,
+.botones-form2 input[type="reset"]:hover {
+    background-color: #3f2e0c;
+}
+
+/* Pie de página */
+footer {
+    max-width: 680px;
+    margin: 28px auto 0;
+    text-align: center;
+    font-size: 0.85rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}

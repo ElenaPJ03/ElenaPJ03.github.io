@@ -1,0 +1,155 @@
+/* Base y tipografía */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #2d2622;
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* Fondo cálido con patrón sutil en los laterales */
+    background-color: #f3e8da;
+    background-image:
+        radial-gradient(rgba(140, 59, 43, 0.24) 1.6px, transparent 1.6px),
+        radial-gradient(rgba(63, 89, 70, 0.2) 1.6px, #f3e8da 1.6px);
+    background-size: 28px 28px;
+    background-position: 0 0, 14px 14px;
+}
+
+/* Cabecera */
+header {
+    background-color: #8c3b2b;
+    color: #fffaf5;
+    text-align: center;
+    padding: 24px 16px;
+    border-bottom: 4px solid #5e2418;
+}
+
+header h1 {
+    font-size: 2rem;
+    letter-spacing: 0.5px;
+}
+
+/* Contenedor de la tabla y contenido principal */
+table {
+    width: 100%;
+    max-width: 860px;
+    margin: 34px auto 16px;
+    border-collapse: collapse;
+    background-color: #f7ede1;
+    border: 2px solid #cfab86;
+    box-shadow: 0 10px 28px rgba(45, 38, 34, 0.12);
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+caption {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #8c3b2b;
+    margin-bottom: 14px;
+    text-align: center;
+}
+
+/* Encabezado de la tabla */
+thead th {
+    background-color: #8c3b2b;
+    color: #fffaf5;
+    padding: 13px 10px;
+    font-size: 0.92rem;
+    letter-spacing: 0.5px;
+    border: 1px solid #6e2c1f;
+    text-align: center;
+}
+
+/* Celdas del cuerpo */
+tbody th,
+tbody td {
+    padding: 12px 10px;
+    font-size: 0.9rem;
+    font-weight: normal;
+    border: 1px solid #decbb5;
+    text-align: center;
+}
+
+/* Primera columna (días de la semana) */
+tbody tr th:first-child {
+    font-weight: 700;
+    color: #3f5946;
+    background-color: #efe2d1;
+    text-align: left;
+    padding-left: 14px;
+}
+
+/* Filas alternas suaves */
+tbody tr:nth-child(even) {
+    background-color: #fcf7f1;
+}
+
+tbody tr:hover {
+    background-color: #f2e4d3;
+}
+
+/* Pie de tabla */
+tfoot th,
+tfoot td {
+    background-color: #ebe0d1;
+    color: #2d2622;
+    padding: 12px 14px;
+    font-size: 0.9rem;
+    border: 1px solid #cfab86;
+}
+
+tfoot th {
+    font-weight: 700;
+    color: #8c3b2b;
+    text-align: left;
+}
+
+tfoot td {
+    text-align: left;
+}
+
+/* Bloque principal vacío */
+main {
+    flex: 1;
+}
+
+/* Pie de página */
+footer {
+    background-color: #2d2622;
+    color: #f3ece4;
+    text-align: center;
+    padding: 18px 16px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+footer a {
+    color: #f6c7b6;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Adaptación en pantallas pequeñas */
+@media (max-width: 700px) {
+    table {
+        display: block;
+        overflow-x: auto;
+        margin: 20px 12px;
+        width: auto;
+    }
+}

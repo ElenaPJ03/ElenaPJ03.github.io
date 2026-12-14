@@ -1,0 +1,217 @@
+/* Base y tipografía */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #2d2622;
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* Fondo cálido con patrón sutil en los laterales */
+    background-color: #f3e8da;
+    background-image:
+        radial-gradient(rgba(140, 59, 43, 0.24) 1.6px, transparent 1.6px),
+        radial-gradient(rgba(63, 89, 70, 0.2) 1.6px, #f3e8da 1.6px);
+    background-size: 28px 28px;
+    background-position: 0 0, 14px 14px;
+}
+
+/* Cabecera */
+header {
+    background-color: #8c3b2b;
+    color: #fffaf5;
+    text-align: center;
+    padding: 24px 16px;
+    border-bottom: 4px solid #5e2418;
+}
+
+header h1,
+header h2 {
+    letter-spacing: 0.5px;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+header h2 {
+    font-size: 1.4rem;
+    font-weight: normal;
+    margin-top: 4px;
+    color: #f6dfd7;
+}
+
+/* Contenedor principal centrado con marco lateral */
+main {
+    width: 100%;
+    max-width: 740px;
+    margin: 34px auto;
+    padding: 32px 34px;
+    flex: 1;
+    background-color: #f7ede1;
+    border-left: 5px solid #cfab86;
+    border-right: 5px solid #cfab86;
+    border-radius: 8px;
+    box-shadow: 0 10px 28px rgba(45, 38, 34, 0.12);
+}
+
+/* Grupos y etiquetas del formulario */
+form fieldset {
+    background-color: #fbf5ee;
+    border: 1px solid #d5bfa5;
+    border-left: 5px solid #3f5946;
+    border-radius: 6px;
+    padding: 18px 20px;
+    margin-bottom: 22px;
+}
+
+form legend {
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #3f5946;
+    background-color: #f7ede1;
+    border: 1px solid #d5bfa5;
+    border-radius: 4px;
+    padding: 2px 10px;
+}
+
+form label {
+    font-family: system-ui, -apple-system, sans-serif;
+    display: block;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #2d2622;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+form label:first-child {
+    margin-top: 0;
+}
+
+/* Campos de texto, selección y área de mensaje */
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form input[type="date"],
+form input[type="time"],
+form input[type="number"],
+form select,
+form textarea {
+    width: 100%;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.95rem;
+    color: #2d2622;
+    background-color: #fffaf5;
+    border: 1px solid #cbb499;
+    border-radius: 6px;
+    padding: 10px 12px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+    color: #8a796d;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-color: #8c3b2b;
+    box-shadow: 0 0 0 3px rgba(140, 59, 43, 0.16);
+}
+
+form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Radio y checkbox en línea */
+form input[type="radio"],
+form input[type="checkbox"] {
+    width: auto;
+    margin-right: 6px;
+    accent-color: #8c3b2b;
+    vertical-align: middle;
+}
+
+/* Botones de enviar / limpiar */
+form input[type="submit"],
+form input[type="reset"],
+form button {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #8c3b2b;
+    color: #fffaf5;
+    border: none;
+    border-radius: 6px;
+    padding: 11px 24px;
+    margin-top: 10px;
+    margin-right: 10px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(140, 59, 43, 0.25);
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+form input[type="reset"] {
+    background-color: #5c4b40;
+    box-shadow: 0 3px 10px rgba(92, 75, 64, 0.2);
+}
+
+form input[type="submit"]:hover,
+form input[type="submit"]:focus-visible,
+form button:hover,
+form button:focus-visible {
+    background-color: #63271b;
+    transform: translateY(-1px);
+}
+
+form input[type="reset"]:hover,
+form input[type="reset"]:focus-visible {
+    background-color: #46382f;
+}
+
+/* Pie de página */
+footer {
+    background-color: #2d2622;
+    color: #f3ece4;
+    text-align: center;
+    padding: 18px 16px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+footer a {
+    color: #f6c7b6;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Adaptación a móviles */
+@media (max-width: 780px) {
+    main {
+        border-left: none;
+        border-right: none;
+        border-radius: 0;
+        margin: 20px auto;
+        padding: 22px 18px;
+    }
+}

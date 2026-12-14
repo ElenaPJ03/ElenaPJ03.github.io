@@ -1,0 +1,119 @@
+/* Reset y base */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #fbf7f2;
+    color: #2b2623;
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabecera */
+header {
+    background-color: #378ba0;
+    color: #fffaf5;
+    padding: 28px 20px;
+    text-align: center;
+    border-bottom: 4px solid #18455f;
+}
+
+header h1 {
+    font-size: 2rem;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+header h2 {
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #f6dfd7;
+}
+
+/* Navegación */
+nav {
+    background-color: #f2e8dc;
+    border-bottom: 1px solid #dfd0be;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 10px 16px;
+}
+
+nav li a {
+    font-family: system-ui, -apple-system, sans-serif;
+    display: block;
+    padding: 8px 16px;
+    color: #3d2c24;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+nav li a:hover,
+nav li a:focus-visible {
+    color: #18455f;
+    background-color: #fffaf5;
+    border-bottom-color: #18455f
+}
+
+/* Contenedor principal sin cuadros en section, article y aside */
+main {
+    width: 100%;
+    max-width: 1040px;
+    margin: 28px auto;
+    padding: 0 16px;
+    flex: 1;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+section,
+article,
+aside {
+    background: none;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+    min-height: 0;
+}
+
+/* Pie de página */
+footer {
+    background-color: #2b2623;
+    color: #e6ddd3;
+    text-align: center;
+    padding: 16px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.85rem;
+}
+
+/* Adaptación a móviles */
+@media (max-width: 800px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
